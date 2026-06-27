@@ -1,0 +1,60 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+/site-packages/
+
+# Virtual environments
+.venv
+.venv-macos
+
+# Manim Outputs (Videos and Images)
+/media/
+/videos/
+/images/
+*/media/
+*.mp4
+*.mov
+*.gif
+*.png
+*.svg
+*.webp
+
+# Manim Cache and Data
+/cache/
+*.json
+*.pkl
+__pycache__/
+*.pyc
+
+# Manim LaTeX Files
+# (Optional: keep if you want to save your temporary TeX files, though Manim recreates them)
+*.tex
+*.vrb
+*.dvi
+*.log
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.pdf
+
+# Python Dependencies and Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+
+# OS/Editor Junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
